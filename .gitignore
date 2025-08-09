@@ -1,0 +1,55 @@
+# Configuration de base de données
+config.php
+
+# Fichiers de logs
+*.log
+logs/
+
+# Fichiers temporaires
+*.tmp
+*.temp
+temp/
+
+# Fichiers de cache
+cache/
+*.cache
+
+# Fichiers d'upload
+uploads/
+*.upload
+
+# Fichiers de session
+sessions/
+*.sess
+
+# Fichiers de configuration serveur
+.htaccess
+.htpasswd
+
+# Fichiers d'environnement
+.env
+.env.local
+.env.production
+
+# Fichiers de sauvegarde
+*.bak
+*.backup
+*.sql.bak
+
+# Fichiers système
+.DS_Store
+Thumbs.db
+
+# Fichiers d'IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Fichiers de dépendances (si vous utilisez Composer)
+vendor/
+composer.lock
+
+# Fichiers de build
+build/
+dist/
